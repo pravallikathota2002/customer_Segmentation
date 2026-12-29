@@ -1,6 +1,10 @@
 # customer_Segmentation
 This repository showcases a selection of machine learning projects undertaken to understand and master various ML concepts. Each project reflects commitment to applying theoretical knowledge to practical scenarios, demonstrating proficiency in machine learning techniques and tools.
 
+## 🎥 Demo Video: Predicting Customer Segments
+
+https://github.com/user-attachments/assets/1c981700-b05f-4fb4-bb42-66a7678ba7a8
+
 
 # 🛍️ Customer Segmentation Project: Behavioral & Demographic Analysis
 
